@@ -2,6 +2,10 @@
 
 A comprehensive healthcare platform built with **Next.js 15**, **Prisma**, **Clerk Authentication**, **Tailwind CSS**, and **Vonage Video API** for seamless doctor-patient consultations.
 
+## 🔗 Live Demo
+
+**[🌐 View Live Application](https://wellnessroute.netlify.app/)**
+
 ### 🏠 **Homepage & Landing**
 ![Homepage](./public/readme/Preview%20short.png)
 *Modern landing page showcasing the platform's key features and benefits*
